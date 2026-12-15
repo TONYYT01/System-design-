@@ -55,28 +55,54 @@
 // }
 
 
+// class Employee
+// {
+//     public virtual void Work()
+//     {
+//         Console.WriteLine("This is Employee Work ");
+//     }
+// }   
+// class Developer : Employee
+// {   
+//     public override void Work()
+//     {
+//         Console.WriteLine("This is Develper work");
+//     }
+// }
+
+// class Program
+// {
+//     static void Main()
+//     {
+//         Developer dev=new Developer();
+//         dev.Work();
+//         Employee Emp=new Employee();
+//         Emp.Work();
+//     }
+// }
+
 class Employee
 {
+    public string Name{get;set;}="";
     public virtual void Work()
     {
-        Console.WriteLine("This is Employee Work ");
-    }
-}   
-class Developer : Employee
-{   
-    public override void Work()
-    {
-        Console.WriteLine("This is Develper work");
+        Console.WriteLine("I am in the Employee Work");
     }
 }
-
+class Developer:Employee
+{
+    public override void Work()
+    {
+        Console.WriteLine("I am in the Developer Work");
+    }
+}
 class Program
 {
     static void Main()
     {
         Developer dev=new Developer();
         dev.Work();
-        Employee Emp=new Employee();
-        Emp.Work();
-    }
+        Employee emp=new Employee();
+        emp.Work();
+    }   
 }
